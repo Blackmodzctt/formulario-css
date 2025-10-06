@@ -1,0 +1,128 @@
+@import url('https://fonts.googleapis.com/css2?family=Poppins:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap');
+
+* {
+    margin: 0%;
+    padding: 0%;
+    box-sizing: border-box;
+}
+
+body {
+    font-family: "Poppins", sans-serif;
+    font-weight: 400;
+    font-style: normal;
+    display: flex;
+    /*mexe no eixo principal*/ 
+    justify-content: center;
+    /*mexe no eixo tranversal*/
+    align-items: center;
+    min-height: 100vh;
+    background-image: url(./img/backroundimage.jpg);
+    background-size: cover;
+    background-position: center;
+}
+
+/* caixa principal*/
+.container {
+    width: 420px;
+    background-color: transparent;
+    border: 2px solid rgba(255, 255, 255, .2);
+    border-radius: 10px;
+    color: #000;
+    padding: 30px 40px;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .2);
+    backdrop-filter: blur(5px);
+}
+
+/*alterando o tamanho do titulo de primeiro nivel da caixa principal*/ 
+.container h1 {
+    font-size: 2.3em;
+    text-align: center;
+}
+
+/*alterando as propriedades do formulario*/
+.input-box {
+    position: relative; /* muda a posição do elemento de acordo com minha necessidade*/
+    width: 100%;
+    height: 50px;
+    margin: 30px 0px;
+}  
+
+/*alterando o comportamento do input que está dentro da div*/ 
+.input-box input {
+    width: 100%;
+    height: 100%;
+    background-color: transparent;
+    border: 2px solid black;
+    outline: none;
+    color: #000;
+    padding: 20px 45px 20px 20px;
+}
+
+.input-box input::placeholder {
+    color: rgb(87, 83, 83);
+}
+
+.input-box i {
+    position: absolute;
+    right: 20px;
+    top: 35%;
+    font-size: 20px;
+}
+
+/*Seção da check e texto de esquecer a senha*/
+.lembrar-senha {
+    display: flex;
+    justify-content: space-between;
+}
+
+.lembrar-senha label input {
+    accent-color: #fff;
+    margin-right: 5px;
+}
+
+.lembrar-senha a {
+    text-decoration: none;
+    color: #000;
+}
+
+.lembrar-senha a:hover {
+    text-decoration: underline;
+}
+
+.login {
+    width: 100%;
+    height: 50px;
+    background-color: #fff;
+    border: none;
+    border-radius: 40px;
+    font-size: 1em;
+    color: #333;
+    font-weight: 600;
+    box-shadow: 0 0 10px rgba(0, 0, 0, .1);
+    margin-top: 20px;
+    cursor: pointer;
+}
+
+.login:hover {
+    background-color: transparent;
+    border: 2px solid;
+    color: #000;
+    transition: 0.5s;
+}
+
+.cadastro {
+    font-size: 14px;
+    text-align: center;
+    margin: 20px 0 15px;
+}
+
+.cadastro a {
+    text-decoration: none;
+    color: black;
+    font-weight: 600;
+}
+
+.cadastro a:hover {
+    text-decoration: underline;
+}
+
